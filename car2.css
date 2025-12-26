@@ -1,0 +1,86 @@
+.car2-content {
+    display: flex;
+    width: 400px;
+    height: 600px;
+    /* background-color: aquamarine; */
+    background-image: url(./小车项目素材包/images/road2.png);
+}
+
+.left-green {
+    height: 600px;
+    width: 80px;
+    /* background-color: black; */
+}
+
+.right-green {
+    height: 600px;
+    width: 80px;
+    /* background-color: brown; */
+}
+
+.road {
+    height: 600px;
+    width: 240px;
+    /* background-color: blue; */
+    position: relative;
+}
+
+.my-car {
+    width: 40px;
+    height: 90px;
+    /* background-color: chartreuse; */
+    background-size: 40px 90px;
+    background-image: url(./meme1.gif);
+    position: absolute;
+    left: 70px;
+    bottom: 20px;
+
+}
+
+.my-car2 {
+    width: 40px;
+    height: 90px;
+    /* background-color: chartreuse; */
+    background-size: 40px 90px;
+    background-image: url(./meme2.gif);
+    position: absolute;
+    left: 130px;
+    bottom: 20px;
+
+}
+
+.my-car3 {
+    width: 40px;
+    height: 90px;
+    /* background-color: chartreuse; */
+    background-size: 40px 90px;
+    background-image: url(./meme3.gif);
+    position: absolute;
+    left: 190px;
+    bottom: 20px;
+
+}
+
+.my-car4 {
+    width: 40px;
+    height: 90px;
+    /* background-color: chartreuse; */
+    background-size: 40px 90px;
+    background-image: url(./meme4.gif);
+    position: absolute;
+    left: 10px;
+    bottom: 20px;
+
+}
+
+.my-car5 {
+    width: 200px;
+    height: 200px;
+    /* background-color: chartreuse; */
+    background-size: 200px 200px;
+    background-image: url(./meme5.gif);
+    position: absolute;
+    left: 20px;
+    bottom: 250px;
+
+}
